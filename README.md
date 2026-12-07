@@ -74,5 +74,7 @@ Comparing the baseline fixed-decay model ($\rho = 0.99$, Barber et al., 2023) ag
    ```bash
    git clone [https://github.com/](https://github.com/)<your-username>/<your-repo-name>.git
    cd <your-repo-name>
+<img width="3600" height="1500" alt="연구 2 결과" src="https://github.com/user-attachments/assets/6e86c010-b996-4b66-813f-8aaeb8c0ae2e" />
+<img width="4200" height="2700" alt="연구 1 결과" src="https://github.com/user-attachments/assets/c80ab362-2bec-47f0-980f-f9a69b9d25e0" />
 
    
